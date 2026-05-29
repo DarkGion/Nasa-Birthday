@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espaço Temporal - Seus Aniversários na NASA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>O Universo no Seu Aniversário 🌌</h1>
+        <p>Insira sua data de nascimento e descubra o que a NASA registrou em cada um dos seus aniversários.</p>
+        
+        <div class="form-group">
+            <input type="date" id="birthdate" max="2026-12-31">
+            <button id="search-btn">Viajar no Tempo</button>
+        </div>
+
+        <div id="loading" class="hidden">Buscando estrelas nas memórias... ⏳</div>
+
+        <div id="gallery" class="gallery"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
